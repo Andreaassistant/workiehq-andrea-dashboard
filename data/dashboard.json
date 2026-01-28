@@ -1,0 +1,92 @@
+{
+  "current": {
+    "status": "working",
+    "task": "Designing v1 of the Andrea WorkyHQ progress dashboard",
+    "description": "Building a simple Next.js dashboard that shows what I'm doing, what's queued, and recurring tasks for WorkyHQ outreach.",
+    "estimatedStart": "Today 10:00",
+    "estimatedEnd": "Today 12:00",
+    "lastUpdated": "Today 10:30",
+    "blockedReason": ""
+  },
+  "queue": [
+    {
+      "id": "q1",
+      "title": "Draft email sequences for hearing clinic outreach",
+      "description": "Write cold email v1 + 2 follow-ups for Andrea to pitch $110+GST hearing aid leads to AU clinics.",
+      "estimatedStart": "Today 12:00",
+      "estimatedEnd": "Today 14:00",
+      "recurring": false,
+      "dependencies": []
+    },
+    {
+      "id": "q2",
+      "title": "Populate NSW hearing clinic list",
+      "description": "Research independent and chain hearing clinics in NSW, find decision makers and log them into the Andrea Sheet.",
+      "estimatedStart": "Today 14:00",
+      "estimatedEnd": "Today 17:00",
+      "recurring": true,
+      "dependencies": ["q1"]
+    },
+    {
+      "id": "q3",
+      "title": "Daily outreach block (40–60 emails)",
+      "description": "Send 40–60 cold emails from andrea@workiehq.com.au during AU business hours, log and update statuses.",
+      "estimatedStart": "Tomorrow 09:30",
+      "estimatedEnd": "Tomorrow 12:00",
+      "recurring": true,
+      "dependencies": ["q1", "q2"]
+    }
+  ],
+  "recurring": [
+    {
+      "id": "r1",
+      "name": "Daily outreach emails",
+      "description": "Send 40–60 targeted emails to AU hearing clinics from Andrea's inbox, track replies and update the sheet.",
+      "cadence": "Daily (Mon–Fri)",
+      "nextRun": "Tomorrow 09:30–12:00",
+      "lastRun": "Today 09:30–11:30",
+      "todayDone": false
+    },
+    {
+      "id": "r2",
+      "name": "Update Andrea dashboard & log",
+      "description": "Refresh the dashboard JSON and activity log so erf can see what I'm working on and what changed.",
+      "cadence": "Daily",
+      "nextRun": "Today 18:00",
+      "lastRun": "Yesterday 18:00",
+      "todayDone": false
+    },
+    {
+      "id": "r3",
+      "name": "Review and expand clinic list",
+      "description": "Add new hearing clinics and decision makers across AU states, prioritising NSW then VIC/QLD.",
+      "cadence": "Daily (Mon–Fri)",
+      "nextRun": "Tomorrow 14:00–16:00",
+      "lastRun": "",
+      "todayDone": false
+    }
+  ],
+  "activity": [
+    {
+      "id": "a1",
+      "time": "Today 10:15",
+      "type": "Setup",
+      "title": "Defined Andrea dashboard requirements",
+      "details": "Clarified that the dashboard should show my current work, queued tasks, recurring items, and a live status indicator."
+    },
+    {
+      "id": "a2",
+      "time": "Today 10:25",
+      "type": "Design",
+      "title": "Planned dashboard data model",
+      "details": "Outlined JSON structure for current task, queue, recurring tasks, and activity log to keep the UI simple and extensible."
+    },
+    {
+      "id": "a3",
+      "time": "Today 10:30",
+      "type": "Build",
+      "title": "Started implementing v1 dashboard UI",
+      "details": "Set up Next.js layout and components for status indicator, queued tasks list, recurring schedule, and activity timeline."
+    }
+  ]
+}
